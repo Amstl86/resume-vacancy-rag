@@ -5,3 +5,6 @@ langchain-chroma
 chromadb
 pypdf
 sentence-transformers
+langchain-text-splitters
+langchain-ollama
+langchain-core
