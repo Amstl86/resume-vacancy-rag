@@ -48,7 +48,7 @@ def process_resume(uploaded_file) -> Chroma:
     embeddings = get_embedding()
     vectorstore = Chroma.from_documents(
         documents=chunks,
-        embeddings=embeddings,
+        embedding=embeddings,
         persist_directory=CHROMA_PATH,
     )
 
